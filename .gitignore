@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Common local artifacts (按课程技术栈增删)
+build/
+__pycache__/
+*.py[cod]
