@@ -12,7 +12,7 @@
 - `EXP/EXP_n/report/`：当单次实验同时包含报告 PDF、截图、模板或源码时建议收进 `report/`；仅有一份报告 PDF 时也可直接平铺。
 - `CCP/`：综合课程设计 / 课程设计资料与报告。
 - `resources/`：全课程共用的指导书、手册和教师原始资料。
-- `report(template)/`：放在对应 `EXP/` 或 `CCP/` 下，不要在本模板仓库里复制一份副本——统一从 [`LaTex-Template`](https://github.com/CQUT-OpenProject/LaTex-Template) 的 `通用课程报告/` 获取，避免多处漂移。
+- `report(template)/`：放在对应 `EXP/` 或 `CCP/` 下，不要在本模板仓库里复制一份副本——统一从 [`LaTeX-Template`](https://github.com/CQUT-OpenProject/LaTeX-Template) 的 `通用课程报告/` 获取，避免多处漂移。
 - 独立课设仓库（`<课程缩写>_<项目名>`）的归属约定（保持单一真实来源，不要在两边各放一份）：
   - 无独立课设仓库时，资料、报告模板与成稿统一放在课程仓库 `CCP/` 下。
   - 有独立课设仓库时，若存在课程主仓库，任务书/选题/评分细则等课程级资料放主仓库 `CCP/`，两边 `README.md` 互相链接。

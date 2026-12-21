@@ -32,5 +32,5 @@
 
 ## 报告模板
 
-<!-- 若本仓库放入了 report(template)/，保留下面说明并删除多余内容；否则可改为直接指向 LaTex-Template -->
-LaTeX 报告模板统一维护在 [`CQUT-OpenProject/LaTex-Template`](https://github.com/CQUT-OpenProject/LaTex-Template) 的 `通用课程报告/` 目录。放入 `EXP/report(template)/` 或 `CCP/report(template)/` 后，在对应目录运行 `tectonic template.tex` 即可编译。
+<!-- 若本仓库放入了 report(template)/，保留下面说明并删除多余内容；否则可改为直接指向 LaTeX-Template -->
+LaTeX 报告模板统一维护在 [`CQUT-OpenProject/LaTeX-Template`](https://github.com/CQUT-OpenProject/LaTeX-Template) 的 `通用课程报告/` 目录。放入 `EXP/report(template)/` 或 `CCP/report(template)/` 后，在对应目录运行 `tectonic template.tex` 即可编译。
