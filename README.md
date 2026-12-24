@@ -1,17 +1,17 @@
 # <课程中文名>
 
 > [!TIP]
-> 这是一个课程仓库模板。使用本模板创建新仓库后，请先阅读 [`TEMPLATE.md`](TEMPLATE.md) 完成初始化，然后删除本提示块和 `TEMPLATE.md`。
+> 本仓库为课程模板。创建新仓库后，按 [`TEMPLATE.md`](TEMPLATE.md) 完成初始化，再删除本提示块与 `TEMPLATE.md`。
 
 > [!NOTE]
-> - <可选：环境限制、非官方工具链、子模块初始化等关键提醒；无则删除此条>
+> - <可选：环境限制、非官方工具链或子模块初始化提醒；无则删除整个提示块>
 
 ## 目录结构
 
 | 目录 | 说明 |
 | --- | --- |
 | [`EXP/`](EXP/) | 实验工程、代码与实验报告 |
-<!-- 按需保留或删除以下行，不要创建空目录 -->
+<!-- 按需启用以下行，不要创建空目录 -->
 <!-- | [`EXP/report(template)/`](<EXP/report(template)/>) | LaTeX 实验报告模板（`template.tex`） | -->
 <!-- | [`resources/`](resources/) | 课程共用指导书、手册与原始资料 | -->
 
@@ -23,13 +23,13 @@
 
 ## 环境与运行
 
-<!-- 按课程实际工具链填写，例如编译、运行、烧录、Packet Tracer 打开方式或 Conda 环境配置 -->
+<!-- 按课程工具链填写编译、运行、烧录、Packet Tracer 或 Conda 等步骤 -->
 
-```bash
+```sh
 # 示例命令
 ```
 
 ## 报告模板
 
-<!-- 若本仓库放入了 report(template)/，保留下面说明并删除多余内容；否则可改为直接指向 LaTeX-Template -->
-LaTeX 报告模板统一维护在 [`CQUT-OpenProject/LaTeX-Template`](https://github.com/CQUT-OpenProject/LaTeX-Template) 的 `通用课程报告/` 目录。放入 `EXP/report(template)/` 后，在对应目录运行 `tectonic template.tex` 即可编译。
+<!-- 已放入 EXP/report(template)/ 时保留下方说明；否则改为直接链接 LaTeX-Template -->
+模板统一维护在 [`CQUT-OpenProject/LaTeX-Template`](https://github.com/CQUT-OpenProject/LaTeX-Template) 的 `通用课程报告/` 目录。放入 `EXP/report(template)/` 后运行 `tectonic template.tex` 即可编译。
